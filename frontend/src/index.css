@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+/* Add in your global CSS file or index.css */
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-20px); }
+  100% { transform: translateY(0px); }
+}
+
+.animate-float-slow {
+  animation: float 8s ease-in-out infinite;
+}
+.animate-float-fast {
+  animation: float 5s ease-in-out infinite;
+}
